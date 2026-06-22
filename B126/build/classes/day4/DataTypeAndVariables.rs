@@ -1,0 +1,2 @@
+day4.initializeVariable
+day4.DataTypeAndVariables
